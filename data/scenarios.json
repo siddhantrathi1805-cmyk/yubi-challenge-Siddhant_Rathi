@@ -1,0 +1,9 @@
+[
+  {"name": "calm",        "sigma": 2.0, "p_informed": 0.05},
+  {"name": "volatile",    "sigma": 8.0, "p_informed": 0.10},
+  {"name": "toxic_flow",  "sigma": 3.0, "p_informed": 0.45, "informed_max_size": 8},
+  {"name": "flash_jumps", "sigma": 3.0, "jump_prob": 0.01, "jump_size": 150.0, "p_informed": 0.30},
+  {"name": "trend_down",  "sigma": 3.0, "drift": -0.8, "p_informed": 0.20},
+  {"name": "feed_glitch", "sigma": 3.0, "p_informed": 0.10, "bad_data_prob": 0.05},
+  {"name": "thin_market", "sigma": 3.0, "p_noise": 0.08, "p_informed": 0.20}
+]
