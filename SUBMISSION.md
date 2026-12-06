@@ -3,7 +3,7 @@
 **Candidate Name:** Siddhant Rathi
 **Institution & Roll Identifier:** VIT-AP University, Amaravati, Andhra Pradesh | 23BCE8600
 **GitHub Repository Link:** https://github.com/siddhantrathi1805-cmyk/yubi-challenge-Siddhant_Rathi
-**Target Commit Hash:** See commit SHA submitted to campus coordinator
+**Target Commit Hash:** 0c49906838069d20ed78c14290e4b6df6107cdb0
 
 ## 1. Problem Definition
 A market maker quotes a bid and an ask and earns the spread. It loses through **adverse selection** (informed traders hit stale quotes before the price moves) and **inventory risk** (one-sided fills leave an exposed position). The goal is to stay profitable, detect toxic flow, and never breach risk limits.
